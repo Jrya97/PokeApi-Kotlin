@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Pokedex</string>
+    
+    <!-- Login -->
+    <string name="login_subtitle">Descubre el mundo Pokémon</string>
+    <string name="email">Email</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="no_account_register">¿No tienes cuenta? Regístrate aquí</string>
+    
+    <!-- Pokemon List -->
+    <string name="pokemon_list_title">Pokédex</string>
+    <string name="search_pokemon">Buscar Pokémon...</string>
+    <string name="logout">Cerrar Sesión</string>
+    
+    <!-- Pokemon Detail -->
+    <string name="pokemon_detail_title">Detalle del Pokémon</string>
+    <string name="height">Altura</string>
+    <string name="weight">Peso</string>
+    <string name="base_experience">Experiencia Base</string>
+    <string name="types">Tipos</string>
+    <string name="stats">Estadísticas</string>
+    <string name="base_stats">Estadísticas Base</string>
+    <string name="abilities">Habilidades</string>
+    
+    <!-- Stats -->
+    <string name="hp">HP</string>
+    <string name="attack">Ataque</string>
+    <string name="defense">Defensa</string>
+    <string name="special_attack">Ataque Especial</string>
+    <string name="special_defense">Defensa Especial</string>
+    <string name="speed">Velocidad</string>
+    
+    <!-- Units -->
+    <string name="height_unit">%1$d dm</string>
+    <string name="weight_unit">%1$d hg</string>
+    
+    <!-- Errors -->
+    <string name="error_loading_pokemon">Error al cargar Pokémon</string>
+    <string name="error_network">Error de conexión</string>
+    <string name="retry">Reintentar</string>
+</resources>
